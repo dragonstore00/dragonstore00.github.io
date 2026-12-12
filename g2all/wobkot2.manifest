@@ -1,0 +1,20 @@
+CACHE MANIFEST
+
+CACHE:
+../dragon-logo.jpg
+../ui/run.css
+../ui/status.js
+../img.jpg
+../style.css
+goldhen_2.4b18.14.bin
+index.html
+wobkot\main.js
+wobkot\kernel.js
+wobkot\userland.js
+wobkot\worker.js
+wobkot\misc.js
+wobkot\ps4\afterglow.js
+wobkot\ps4\impl.js
+
+NETWORK:
+*
