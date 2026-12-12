@@ -50,6 +50,11 @@ if (!isPS4) {
             script.onerror = onScriptError;
             document.head.appendChild(script);
         }
+        else {
+            document.addEventListener("DOMContentLoaded", () => {
+                msgs.innerHTML = 'Unsupported Firmware: <span style="color: red;">' + fwVersion + '</span>';
+            });
+        }
     }
 }
 </script>
@@ -64,5 +69,6 @@ if (!isPS4) {
 <div id="msgs">Loading GoldHEN v2.4b18.14... Please Wait</div><div id="state"></div><pre id="out"></pre>
 </main>
 <footer class="footer"><div>Call: <b>01154756248</b> &nbsp;|&nbsp; WhatsApp: <b>01159075670</b></div><div>Designed by: <span>@Dragon Store</span></div><div class="thanks">Special Thanks to: @Mr Sherif &nbsp;&nbsp;  </div><small>Engine host:Mr PS Store.</small></footer>
+
 <script src="../ui/status.js"></script>
 </body></html>

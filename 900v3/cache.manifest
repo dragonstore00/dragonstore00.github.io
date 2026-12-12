@@ -1,4 +1,5 @@
-CACHE MANIFEST 
+CACHE MANIFEST
+# Corrected identity and logo v2 
 
 CACHE: 
 ../img.jpg
@@ -26,7 +27,7 @@ fan-threshold75.bin
 frontend.js
 ftp.bin
 goldhen_2.3.bin
-goldhen_2.4b18.13.bin
+goldhen_2.4b18.14.bin
 history-blocker.bin
 index.html
 int64.js

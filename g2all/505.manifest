@@ -1,11 +1,16 @@
-CACHE MANIFEST 
-# appcache revision 2 - 9.00-14.02 is now served by the wobkot engine (2026-12-12)
+CACHE MANIFEST
+# Corrected identity and logo v2 
 
+# Dragon Store merged UI v1 transparent footer
 CACHE:
+../index.html
+../mrps-home.css
 ../dragon-logo.jpg
+../dragon-logo.jpg
+../fw13/index.html
+../ui/router.js
 ../ui/run.css
-../ui/status.js
- 
+../ui/status.js 
 ../img.jpg
 ../style.css
 goldhen_2.4b18.14.bin
