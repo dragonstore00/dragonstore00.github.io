@@ -1,17 +1,14 @@
-CACHE MANIFEST
-# Corrected identity and logo v2 
+CACHE MANIFEST 
 
-# Dragon Store merged UI v1 transparent footer
-CACHE:
+CACHE: 
+../img.jpg
 ../index.html
+../fw13/index.html
 ../mrps-home.css
 ../dragon-logo.jpg
-../dragon-logo.jpg
-../fw13/index.html
-../ui/router.js
 ../ui/run.css
-../ui/status.js 
-../img.jpg
+../ui/status.js
+../ui/router.js
 ../style.css
 goldhen_2.4b18.14.bin
 index.html

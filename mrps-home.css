@@ -25,9 +25,9 @@
 
 html, body {
     min-height: 100vh;
-    background-image: linear-gradient(rgba(2, 9, 20, 0.30), rgba(2, 9, 20, 0.30)), url('img.jpg');
+    background-image: url('img.jpg');
     background-position: center center;
-    background-size: cover;
+    background-size: 100% 100%;
     background-repeat: no-repeat;
     background-color: var(--bg-dark);
     color: #ffffff;
@@ -435,7 +435,7 @@ html, body {
     .footer-bar { padding: 8px 15px; font-size: 15px; }
 }
 
-/* Dragon Store firmware card */
+/* DRAGON STORE 13.52 Exclusive Card */
 .card-1352 {
     position: relative;
     border-color: #00f5ff !important;
@@ -482,4 +482,3 @@ html{display:block}body.single-home{min-height:100vh;background-image:linear-gra
 @media(max-width:850px){.header-bar{flex-direction:row}.header-bar #msgs{display:none}.status-indicator{font-size:11px}.brand-name{font-size:16px}.single-launch .card-title{font-size:24px}.footer-bar{font-size:12px}}
 @media(max-height:700px){.single-launch{min-height:260px;padding:22px}.footer-bar{font-size:12px}}
 
-.logo-mini{object-fit:contain!important;background:rgba(4,12,26,.92)}
